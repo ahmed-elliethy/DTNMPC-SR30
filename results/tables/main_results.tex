@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering
+\caption{Main comparison on the degraded engine $h_d$ (5 reference seeds).}
+\label{tab:main_results}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{lcccc}
+\hline
+\textbf{Method} & \textbf{Mean action time [ms]} & \textbf{Mean RPM error (5 seeds)} & \textbf{Seed 4 RPM error} & \textbf{Peak $T_{03}$, seed 4 [K]} \\
+\hline
+PB-MPC-D & 127 & 1730 $\pm$ 1023 & 2315 & 1050 \\
+PB-MPC-O & 313 & 2551 $\pm$ 835 & 2971 & 1050 \\
+NN-MPC-D & 0.0161 & 1859 $\pm$ 1088 & 2479 & 1015 \\
+\hline
+\end{tabular}
+\end{table}

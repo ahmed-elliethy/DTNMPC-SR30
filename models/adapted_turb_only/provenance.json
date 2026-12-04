@@ -1,0 +1,15 @@
+{
+ "run": "results/online/const_turb_only",
+ "steps": 5000,
+ "action_time_mean_ms": 0.07089437579270452,
+ "action_time_p99_ms": 0.1653652265667916,
+ "action_time_max_ms": 0.3665839903987944,
+ "loop_time_max_ms": 27.00009598629549,
+ "deadline_misses": 0,
+ "mean_rpm_error": 1431.8352256046708,
+ "mean_rpm_error_last_quarter": 1711.1981933814145,
+ "max_T3_K": 997.2740982156935,
+ "max_du": 0.00010000000000000005,
+ "controller_replacements": 5,
+ "engine_refinements": 2
+}

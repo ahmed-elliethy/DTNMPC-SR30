@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\caption{Side-thread stage times (AMD Ryzen 7 5800H, GTX 1650, Python 3.14, PyTorch 2.15).}
+\label{tab:cycle_time}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{lccccc}
+\hline
+\textbf{Policy} & \textbf{Stage} & \textbf{Mean [s]} & \textbf{Min [s]} & \textbf{Max [s]} & \textbf{Count} \\
+\hline
+Alg. 3 & Engine-model fine-tuning & 0.24 & 0.08 & 0.30 & 12 \\
+Alg. 3 & MPC target generation (CEM, 1000 conditions) & 1.94 & 1.91 & 2.22 & 12 \\
+Alg. 3 & Controller fine-tuning & 0.46 & 0.30 & 1.10 & 12 \\
+Alg. 3 & Total cycle & 2.64 & 2.30 & 3.53 & 12 \\
+Revised & Engine-model fine-tuning & 0.14 & 0.03 & 0.20 & 4 \\
+Revised & MPC labels (CEM, 400 logged + 400 perturbed) & 1.54 & 1.52 & 1.85 & 30 \\
+Revised & Controller fine-tuning (replay) & 3.37 & 2.93 & 4.61 & 17 \\
+Revised & Total check & 3.48 & 1.53 & 6.16 & 30 \\
+\hline
+\end{tabular}
+\end{table}

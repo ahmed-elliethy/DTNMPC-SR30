@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\caption{Ramp $h_0\to h_{\max}$ over 12000 steps (Q1--Q4: mean error per quarter).}
+\label{tab:ramp}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{lcccccccc}
+\hline
+\textbf{Run} & \textbf{Mean RPM error} & \textbf{Q1} & \textbf{Q2} & \textbf{Q3} & \textbf{Q4} & \textbf{Refinements} & \textbf{Replacements} & \textbf{Peak $T_{03}$ [K]} \\
+\hline
+Revised rules (calibrated) & 1715 & 1164 & 1682 & 2298 & 1716 & 4 & 17 & 1038 \\
+Alg. 3 & 1694 & 1068 & 1720 & 2282 & 1708 & 12 & 12 & 1076 \\
+Revised, Rule 2 on window labels only & 4393 & 5359 & 3727 & 5812 & 2673 & 3 & 27 & 1073 \\
+Static NN-MPC-O & 4389 & 1634 & 5102 & 5681 & 5137 & 0 & 0 & 1078 \\
+\hline
+\end{tabular}
+\end{table}

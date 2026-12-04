@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\caption{Main-thread action time with and without the side thread (period $T_s/10=43.6$~ms).}
+\label{tab:concurrent}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{lcccccc}
+\hline
+\textbf{Condition} & \textbf{Mean [ms]} & \textbf{99th pct. [ms]} & \textbf{Max [ms]} & \textbf{Max loop [ms]} & \textbf{Steps $>$ period} & \textbf{Steps} \\
+\hline
+Side thread idle (no adaptation) & 0.099 & 0.203 & 0.310 & 43.1 & 0 & 12000 \\
+Side thread active (revised rules) & 0.082 & 0.169 & 0.378 & 67.0 & 9 & 12000 \\
+Side thread active (Alg. 3) & 0.090 & 0.167 & 0.428 & 74.5 & 5 & 12000 \\
+Stress (back-to-back cycles) & 0.063 & 0.158 & 0.211 & 18.2 & 0 & 2000 \\
+\hline
+\end{tabular}
+\end{table}

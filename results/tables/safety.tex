@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\caption{Operating-limit check on $h_d$ (seed 4). The SR-30 model has no surge line.}
+\label{tab:safety}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{lccc}
+\hline
+\textbf{Method} & \textbf{Peak $N$ [rpm]} & \textbf{Peak $T_{03}$ [K]} & \textbf{Min. surge margin} \\
+\hline
+PB-MPC-D & 77888 & 1050 & n/a \\
+NN-MPC-O & 76473 & 1050 & n/a \\
+DD-MPC-D & 77888 & 1009 & n/a \\
+NN-MPC-D & 77888 & 1015 & n/a \\
+Limit & 80000 & 1100 & not modelled \\
+\hline
+\end{tabular}
+\end{table}

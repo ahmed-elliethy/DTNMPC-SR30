@@ -1,0 +1,6 @@
+Quantity,Value,Limit
+Max $|\Delta W_f|$ at a switching sample [kg/s],1.00e-04,$10^{-4}$
+Max $|\Delta W_f|$ over the whole run [kg/s],1.00e-04,$10^{-4}$
+"Mean RPM error, 50 samples before switch",2395,--
+"Mean RPM error, 50 samples after switch",1907,--
+Trigger-to-activation delay [samples],103--142,--

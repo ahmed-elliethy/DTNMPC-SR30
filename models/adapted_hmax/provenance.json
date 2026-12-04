@@ -1,0 +1,15 @@
+{
+ "run": "results/online/const_hmax",
+ "steps": 5000,
+ "action_time_mean_ms": 0.08296730588772334,
+ "action_time_p99_ms": 0.16584498691372573,
+ "action_time_max_ms": 0.32945501152426004,
+ "loop_time_max_ms": 25.31998499762267,
+ "deadline_misses": 0,
+ "mean_rpm_error": 5556.60951014905,
+ "mean_rpm_error_last_quarter": 4874.370292569083,
+ "max_T3_K": 1033.5082331353353,
+ "max_du": 9.999999999999983e-05,
+ "controller_replacements": 6,
+ "engine_refinements": 1
+}

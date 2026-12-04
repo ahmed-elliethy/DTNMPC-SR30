@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\caption{Worst case over the 4 health levels and 5 reference seeds.}
+\label{tab:constraints_all}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{lccccccccc}
+\hline
+\textbf{Method} & \textbf{Max $|\Delta W_f|$} & \textbf{Min $N$} & \textbf{Max $N$} & \textbf{Peak $T_{03}$} & \textbf{$W_f$ viol.} & \textbf{$\Delta W_f$ viol.} & \textbf{$N$ viol.} & \textbf{$T_{03}>1100$ K} & \textbf{Samples} \\
+\hline
+PB-MPC-D & 1.00e-04 & 49639 & 77888 & 1100 & 0 & 0 & 0 & 4 & 9744 \\
+PB-MPC-O & 1.00e-04 & 49639 & 77053 & 1104 & 0 & 0 & 0 & 12 & 9744 \\
+NN-MPC-D & 1.00e-04 & 49720 & 77888 & 1031 & 0 & 0 & 0 & 0 & 9744 \\
+NN-MPC-O & 1.00e-04 & 49639 & 76473 & 1104 & 0 & 0 & 0 & 10 & 9744 \\
+DD-MPC-D & 1.00e-04 & 49719 & 77888 & 1010 & 0 & 0 & 0 & 0 & 9744 \\
+DD-MPC-O & 1.00e-04 & 49639 & 76866 & 1038 & 0 & 0 & 0 & 0 & 9744 \\
+\hline
+\end{tabular}
+\end{table}

@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\caption{Constraint satisfaction in closed loop on $h_d$ (seed 4).}
+\label{tab:constraints}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{lcccc}
+\hline
+\textbf{Quantity (limit)} & \textbf{PB-MPC-D} & \textbf{NN-MPC-O} & \textbf{DD-MPC-D} & \textbf{NN-MPC-D} \\
+\hline
+Min / max $W_f$ [kg/s] ($u_{\min}(h)$ / 0.0037) & 0.00177 / 0.00370 & 0.00177 / 0.00352 & 0.00177 / 0.00370 & 0.00177 / 0.00370 \\
+Max $|\Delta W_f|$ [kg/s] ($10^{-4}$) & 1.00e-04 & 1.00e-04 & 1.00e-04 & 1.00e-04 \\
+Min / max $N$ [rpm] (40{,}000 / 80{,}000) & 49639 / 77888 & 49639 / 76473 & 49719 / 77888 & 49720 / 77888 \\
+Peak $T_{03}$ [K] (1100, monitored) & 1050 & 1050 & 1009 & 1015 \\
+Violating samples ($W_f$ / $\Delta W_f$ / $N$ / $T_{03}$) & 0 / 0 / 0 / 0 & 0 / 0 / 0 / 0 & 0 / 0 / 0 / 0 & 0 / 0 / 0 / 0 \\
+\hline
+\end{tabular}
+\end{table}

@@ -1,0 +1,15 @@
+{
+ "run": "results/online/const_hd",
+ "steps": 5000,
+ "action_time_mean_ms": 0.0828158445772715,
+ "action_time_p99_ms": 0.1946795140975155,
+ "action_time_max_ms": 0.4194149805698544,
+ "loop_time_max_ms": 24.597214011009783,
+ "deadline_misses": 0,
+ "mean_rpm_error": 1955.9055002193154,
+ "mean_rpm_error_last_quarter": 1741.1674622131302,
+ "max_T3_K": 1048.498694151789,
+ "max_du": 0.00010000000000000005,
+ "controller_replacements": 5,
+ "engine_refinements": 2
+}

@@ -1,0 +1,4 @@
+Level,Gain NN-D vs NN-O [%],Worst seed [%],Seeds without gain,Flame-outs D,Flame-outs O
+mild,25.990211983880947,7.35010047009734,0,0,0
+comp_only,50.158065684748244,19.150430608276434,0,0,0
+turb_only,20.56765473462699,6.826857787149093,0,0,0

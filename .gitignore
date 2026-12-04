@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# raw run logs written by the experiment scripts (large; regenerate them)
+results/online/
+results/extended/
+results/alpha/
+results/open_loop/
+results/figures/extended/
+results/figures/online_*
+results/tables/extended_runs/
+physics_model/figures/

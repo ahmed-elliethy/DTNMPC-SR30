@@ -1,0 +1,15 @@
+{
+ "run": "results/online/const_moderate",
+ "steps": 5000,
+ "action_time_mean_ms": 0.0827229481888935,
+ "action_time_p99_ms": 0.19622251187684014,
+ "action_time_max_ms": 0.4622669948730618,
+ "loop_time_max_ms": 20.512265007710084,
+ "deadline_misses": 0,
+ "mean_rpm_error": 2568.504487091267,
+ "mean_rpm_error_last_quarter": 2225.2387289209573,
+ "max_T3_K": 1073.3170020296097,
+ "max_du": 0.00010000000000000005,
+ "controller_replacements": 5,
+ "engine_refinements": 1
+}

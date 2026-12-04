@@ -1,0 +1,30 @@
+\begin{table}[htbp]
+\centering
+\caption{Mean RPM error (mean $\pm$ std over seeds [4, 11, 12, 13, 14]) per degradation level.}
+\label{tab:extended}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{lccccc}
+\hline
+\textbf{Level} & \textbf{Method} & \textbf{Mean RPM error} & \textbf{Flame-outs} & \textbf{Action time [ms]} & \textbf{Max T03 [K]} \\
+\hline
+mild & NN-MPC-D & 1759 $\pm$ 976 & 0 & 0.0165 & 995 \\
+mild & NN-MPC-O & 2262 $\pm$ 730 & 0 & 0.0166 & 1004 \\
+mild & DD-MPC-D & 1700 $\pm$ 962 & 0 & 9.23 & 1005 \\
+mild & DD-MPC-O & 2014 $\pm$ 894 & 0 & 8.9 & 1006 \\
+mild & PB-MPC-D & 1672 $\pm$ 967 & 0 & 138 & 1006 \\
+mild & PB-MPC-O & 1965 $\pm$ 907 & 0 & 308 & 1006 \\
+comp_only & NN-MPC-D & 1676 $\pm$ 1022 & 0 & 0.0162 & 1030 \\
+comp_only & NN-MPC-O & 3487 $\pm$ 1474 & 0 & 0.0168 & 1060 \\
+comp_only & DD-MPC-D & 1596 $\pm$ 979 & 0 & 8.85 & 1024 \\
+comp_only & DD-MPC-O & 2148 $\pm$ 851 & 0 & 8.75 & 1021 \\
+comp_only & PB-MPC-D & 1514 $\pm$ 940 & 0 & 147 & 1063 \\
+comp_only & PB-MPC-O & 1985 $\pm$ 836 & 0 & 338 & 1063 \\
+turb_only & NN-MPC-D & 1754 $\pm$ 992 & 0 & 0.0156 & 1002 \\
+turb_only & NN-MPC-O & 2094 $\pm$ 944 & 0 & 0.016 & 1000 \\
+turb_only & DD-MPC-D & 1729 $\pm$ 966 & 0 & 8.73 & 1002 \\
+turb_only & DD-MPC-O & 2022 $\pm$ 904 & 0 & 8.72 & 1002 \\
+turb_only & PB-MPC-D & 1694 $\pm$ 977 & 0 & 137 & 1002 \\
+turb_only & PB-MPC-O & 1983 $\pm$ 919 & 0 & 299 & 1002 \\
+\hline
+\end{tabular}
+\end{table}
