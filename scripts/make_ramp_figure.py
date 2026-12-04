@@ -45,20 +45,19 @@ def main(argv=None):
         e = np.abs(d["N_next"] - d["ref"])
         r = rolling(e, a.window)
         ax[0].plot(np.arange(a.window, len(e) + 1), r, color=col, label=f"{lab} (mean {e.mean():.0f})")
-    ax[0].set_ylabel("Rolling |N - r| [rpm]")
-    ax[0].set_title(f"{a.window}-sample rolling mean", loc="right", fontsize=8, color=INK2)
+    ax[0].set_ylabel("Rolling mean |N - r| [rpm]")
     ax[0].legend(loc="upper left", fontsize=8)
     ev = json.loads((on / "ramp_revised" / "events.json").read_text())
     al = [(e["step"], e["alpha"]) for e in ev if e["kind"] == "alpha"]
     ep = [(e["step"], e["eps_k"]) for e in ev if e["kind"] == "eps"]
     ax[1].plot(*zip(*al), "-o", color=C[0], ms=4)
-    for v, lab in ((th["alpha_keep"], "collect"), (th["alpha_refine_now"], "refine now")):
+    for v, lab in ((th["alpha_keep"], r"$T_\alpha$"), (th["alpha_refine_now"], r"$T_{\mathrm{now}}$")):
         _limit(ax[1], v, f"{lab} ({v:.2f} %)")
-    ax[1].set_ylabel("alpha (N, T03) [%]")
+    ax[1].set_ylabel(r"$\alpha$ [%]")
     ax[2].plot(*zip(*ep), "-o", color=C[0], ms=4)
-    _limit(ax[2], th["eps_pct"], f"epsilon ({th['eps_pct']:.2f} %)")
-    ax[2].set_ylabel("eps_k [%]")
-    ax[2].set_xlabel("Sample (health ramps linearly from h0 to h_max)")
+    _limit(ax[2], th["eps_pct"], rf"$\epsilon$ ({th['eps_pct']:.2f} %)")
+    ax[2].set_ylabel(r"$\epsilon_k$ [%]")
+    ax[2].set_xlabel(r"Sample (health ramps linearly from $h_0$ to $h_{\max}$)")
     for kind, ls in (("refine", "--"), ("replace", ":")):
         for e in ev:
             if e["kind"] == kind:
